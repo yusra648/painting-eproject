@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>art gallery</title>
+        <link rel="stylesheet" href="./style.css">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+        <link rel="stylesheet" href="./js.js">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <section class="sec-1">
+                    <input type="search" placeholder="search">
+                </section>
+                <section class="sec-2">
+                    <a href><i class="fa-solid fa-heart"></i>wish list(0)</a>
+                    <a href>Rs</a>
+                    <a href>chackout</a>
+                    <a href>shoping cart</a>
+                    <a href>information</a>
+                    <a href>my account</a>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </section>
+
+            </nav>
+            <section class="sec-4">
+                <div>
+                    <img src="images/Logosmall.png" alt>
+                </div>
+                <div>
+                    <ul>
+                        <li><a href>always opne</a></li>
+                        <li> <a href>+92-21-35250495-96</a></li>
+                        <li><a href>+92 336 2700975</a></li>
+                        <li><a href>+92 301 3354954</a></li>
+                        <li><a href>info@artciti.come</a></li>
+                    </ul>
+                </div>
+
+            </section>
+        </header>
+        <section>
+
+            <div class="slider-container" id="slider">
+                <img class="slider-img active"
+                    src="images/wall0001-1980x910.jpg" alt>
+                <img class="slider-img "
+                    src="images/Web-banner--anwar-Maqsood-1980x910.jpg" alt>
+                <img class="slider-img "
+                    src="images/Web-banner--AQ-Arif-1980x910.jpg" alt>
+                <img class="slider-img "
+                    src="images/Web-banner--salman-farooqui-1980x910.jpg"
+                    alt>
+
+                <div class="anim-overlay" id="overlay"></div>
+
+                <div class="nav-arrow prev"
+                    onclick="changeSlide(-1)">&#10094;</div>
+                <div class="nav-arrow next"
+                    onclick="changeSlide(1)">&#10095;</div>
+            </div>
+
+        </section>
+
+        <section>
+            <h3>FEATURED ARTISTS</h3>
+            <div class="card">
+                <img src="images/img-1.jpg" alt>
+                <img src="images/img-2.jpg" alt>
+                <img src="images/img-3.jpg" alt>
+                <img src="images/img-4.jpg" alt>
+            </div>
+        </section>
+        <section>
+            <h3>POPULAR WITH COLLECTORS</h3>
+            <div class="card">
+                <img src="images/img-5.jpg" alt>
+                <img src="images/img-6.jpg" alt>
+                <img src="images/img-7.jpg" alt>
+                <img src="images/img-8.jpg" alt>
+            </div>
+        </section>
+        <section class="carousel-section">
+            <button class="nav-btn prev"
+                onclick="slideLeft()">&#10094;</button>
+
+            <div class="carousel-wrapper">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="card-1"><img
+                            src="./images/3d-paradise-landscape-wallpaper.jpg">
+                        <div class="icon">
+                            <div><i
+                                    class="fa-solid fa-cart-shopping"></i></div>
+                            <div><i class="fa-solid fa-signal"></i></div>
+                            <div><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                        <div><p>The 3D Paradise Landscape wallpaper shows a
+                                calm, beautiful view with mountains, water, and
+                                a bright sky, giving any space a fresh and
+                                peaceful feel.</p></div>
+                        <div><p>Rs.1000.00</p></div>
+                    </div>
+                    <div class="card-1"><img
+                            src="./images/aerial-shot-waterfall-forested-hills-sunlight.jpg">
+                        <div class="icon">
+                            <div><i
+                                    class="fa-solid fa-cart-shopping"></i></div>
+                            <div><i class="fa-solid fa-signal"></i></div>
+                            <div><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                        <div><p>The aerial view shows a beautiful waterfall
+                                surrounded by green forest, glowing in soft
+                                sunlight. The water sparkles as it flows down,
+                                creating a peaceful and natural scene.</p></div>
+                        <div><p>Rs. 15000.00</p></div>
+                    </div>
+                    <div class="card-1"><img
+                            src="./images/beautiful-rainbow-nature.jpg">
+                        <div class="icon">
+                            <div><i
+                                    class="fa-solid fa-cart-shopping"></i></div>
+                            <div><i class="fa-solid fa-signal"></i></div>
+                            <div><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                        <div><p>A bright rainbow stretches across the sky,
+                                adding beautiful colors to the calm natural
+                                scene. The light and greenery make the view feel
+                                fresh and peaceful.</p></div>
+                        <div><p>Rs. 12000.00</p></div>
+
+                    </div>
+                    <div class="card-1"><img
+                            src="./images/beautiful-view-trees-reflected-lake-maggiore-with-mountain-ticino-switzerland.jpg">
+                        <div class="icon">
+                            <div><i
+                                    class="fa-solid fa-cart-shopping"></i></div>
+                            <div><i class="fa-solid fa-signal"></i></div>
+                            <div><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                        <div><p>The calm lake reflects the tall trees and
+                                distant mountains, creating a perfect
+                                mirror-like view. The soft light and clear water
+                                make the scene peaceful and beautifully
+                                natural.</p></div>
+                        <div><p>Rs. 11000.00</p></div>
+                    </div>
+                    <div class="card-1"><img
+                            src="./images/cascade-boat-clean-china-natural-rural.jpg">
+                        <div class="icon">
+                            <div><i
+                                    class="fa-solid fa-cart-shopping"></i></div>
+                            <div><i class="fa-solid fa-signal"></i></div>
+                            <div><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                        <div><p>A small boat floats gently on the clear river,
+                                surrounded by China's serene rural landscape.
+                                The cascading water and lush greenery create a
+                                calm and natural scene.</p></div>
+                        <div><p>Rs. 1500.00</p></div>
+                    </div>
+                    <div class="card-1"><img
+                            src="./images/forest-waterfall-woods-autumn.jpg">
+                        <div class="icon">
+                            <div><i
+                                    class="fa-solid fa-cart-shopping"></i></div>
+                            <div><i class="fa-solid fa-signal"></i></div>
+                            <div><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                        <div><p>The waterfall cascades through the autumn
+                                forest, surrounded by colorful trees. The golden
+                                and red leaves create a peaceful, magical
+                                woodland scene.</p></div>
+                        <div><p>Rs. 1400.00</p></div>
+                    </div>
+                    <div class="card-1"><img
+                            src="./images/tree-with-orange-leaves-zugspitze-lake-eibsee.jpg">
+                        <div class="icon">
+                            <div><i
+                                    class="fa-solid fa-cart-shopping"></i></div>
+                            <div><i class="fa-solid fa-signal"></i></div>
+                            <div><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                        <div><p>A lone tree with orange leaves stands by Eibsee
+                                lake, with Zugspitze mountains behind, creating
+                                a calm autumn scene.</p></div>
+                        <div><p>Rs. 1800.00</p></div>
+                    </div>
+                    <div class="card-1"><img
+                            src="./images/water-fall (1).jpg">
+                        <div class="icon">
+                            <div><i
+                                    class="fa-solid fa-cart-shopping"></i></div>
+                            <div><i class="fa-solid fa-signal"></i></div>
+                            <div><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                        <div><p>The waterfall tumbles gracefully over rocks,
+                                surrounded by lush greenery. The flowing water
+                                creates a peaceful and refreshing natural
+                                scene.</p></div>
+                        <div><p>Rs. 14000.00</p></div>
+                    </div>
+                    <div class="card-1"><img src="./images/water-fall.jpg">
+                        <div class="icon">
+                            <div><i
+                                    class="fa-solid fa-cart-shopping"></i></div>
+                            <div><i class="fa-solid fa-signal"></i></div>
+                            <div><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                        <div><p>The waterfall tumbles gracefully over rocks,
+                                surrounded by lush greenery. The flowing water
+                                creates a peaceful and refreshing natural
+                                scene</p></div>
+                        <div><p>Rs. 15000.00</p></div>
+                    </div>
+                    <div class="card-1"><img
+                            src="./images/waterfall-nature-thailand.jpg">
+                        <div class="icon">
+                            <div><i
+                                    class="fa-solid fa-cart-shopping"></i></div>
+                            <div><i class="fa-solid fa-signal"></i></div>
+                            <div><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                        <div><p>The waterfall cascades through Thailand's lush
+                                greenery, surrounded by vibrant nature. The
+                                scene feels peaceful and refreshing.</p></div>
+                        <div><p>Rs. 15000.00</p></div>
+                    </div>
+                </div>
+            </div>
+            <button class="nav-btn next"
+                onclick="slideRight()">&#10095;</button>
+        </section>
+        <div><h2>FEATURED PAINTINGS</h2></div>
+        <section class="carousel-section">
+            <button class="nav-btn prev"
+                onclick="slideLeft()">&#10094;</button>
+
+            <div class="carousel-wrapper">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="card-1"><img src="./images/art-1.jpg" alt="">
+                       <div class="btn">
+                        SOLD
+                    </div>
+                        <div>The artwork bursts with vibrant colors and dynamic shapes, creating an energetic and eye-catching visual. It feels lively, creative, and full of imagination.</div>
+                      
+                    </div>
+                    <div class="card-1"><img
+                            src="./images/art-2.jpg">
+                       <div class="btn">HOLD</div>
+                        <div><p>The painting features bold colors and flowing patterns, evoking creativity and movement. It’s vibrant, imaginative, and visually striking.</p></div>
+                       
+                    </div>
+                    <div class="card-1"><img src="./images/art-3.jpg" alt="">
+                       <div class="btn">SLOD</div>
+                        <div><p>The artwork blends soft and bold colors in abstract shapes, creating a calm yet expressive visual. It feels creative, thoughtful, and full of emotion.</p></div>
+                        
+
+                    </div>
+                    <div class="card-1"><img src="./images/art-4.jpg" alt="">
+                           
+                        <div class="icon">
+                            <div><i
+                                    class="fa-solid fa-cart-shopping"></i></div>
+                            <div><i class="fa-solid fa-signal"></i></div>
+                            <div><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                        <div><p>The painting combines bright colors and sharp shapes, giving a lively and energetic feel. It’s bold, dynamic, and full of artistic expression.</p></div>
+                        <div><p>Rs. 15000.00</p></div>
+                    </div>
+                    <div class="card-1"><img
+                            src="./images/art-5.jpg">
+                        <div class="icon">
+                            <div><i
+                                    class="fa-solid fa-cart-shopping"></i></div>
+                            <div><i class="fa-solid fa-signal"></i></div>
+                            <div><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                        <div><p>The artwork features swirling colors and abstract forms, creating a vibrant and imaginative scene. It feels energetic, creative, and full of motion.</p></div>
+                        <div><p>Rs. 15000.00</p></div>
+                    </div>
+                    <div class="card-1"><img src="./images/art-6.jpg" alt="">
+                        <div class="icon">
+                            <div><i
+                                    class="fa-solid fa-cart-shopping"></i></div>
+                            <div><i class="fa-solid fa-signal"></i></div>
+                            <div><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                        <div><p>The painting blends soft pastels and abstract shapes, creating a calm and dreamy visual. It feels gentle, artistic, and soothing.</p></div>
+                        <div><p>Rs. 15000.00</p></div>
+                    </div>
+                    <div class="card-1"><img src="./images/art-7.jpg" alt="">
+                     <div class="btn">SLOD</div>
+                        <div><p>The artwork bursts with vivid colors and bold patterns, creating a lively and energetic visual. It feels dynamic, creative, and full of movement.</p></div>
+                      
+                    </div>
+                    <div class="card-1"><img src="./images/art-8.jpg" alt="">
+                       <DIV class="btn">SLOD</DIV>
+                        <div><p>The painting mixes bright colors with abstract shapes, creating a playful and imaginative scene. It feels lively, creative, and full of energy.</p></div>
+                        
+                    </div>
+                    <div class="card-1"><img src="./images/art-9.jpg" alt="">
+                        <div class="icon">
+                            <div><i class="fa-solid fa-cart-shopping"></i></div>
+                            <div><i class="fa-solid fa-signal"></i></div>
+                            <div><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                        <div><p>The artwork features bold, contrasting colors and abstract forms, creating a striking and dynamic visual. It feels vibrant, energetic, and full of expression.</p></div>
+                        <div><p>Rs 1500.00</p></div>
+                    </div>
+                </div>
+            </div>
+            <button class="nav-btn next"
+                onclick="slideRight()">&#10095;</button>
+        </section>
+
+        <div class="h2"><h3>TESTIMONIAL</h3></div>
+        <div>
+            <div class="pra"><p>
+                    I must say that even in this day"<br><br>
+                    I must say that even in this day and age where all
+                    things tend to get wild, they did a fantastic job from
+                    beginning to end! Congratulation s to the entire team!
+                    Congratulation and many thanks in particular to Artciti!
+                    Cheers to all and stay safe everyone!"</p>
+
+                <br><br>
+                <p>
+                    Artciti - A haven for art loving Pakistanis abroad
+                    "<br><br>We have been surfing various resources for
+                    Pakistani art for quite some time and discovered Artciti
+                    on social media and found it to be among the very best.
+                    I think the collection of art available online caters to
+                    the taste of art enthusiasts and experience collectors
+                    alike. I am sure with modifications in the user
+                    "...More</p>
+
+                <br><br>
+                <p>"I am an Artist on Artciti since April-28-2015. <br><br>
+                    I started selling my work for the first time in my life
+                    through Artciti. They made my first sale possible and up
+                    to now 4 paintings have been sold, thus I am happy and
+                    satisfied.
+                    A bit some more time was taken in some transactions but
+                    later it becom "...More
+                </p>
+            </div>
+        </div>
+
+        <div class="h2"><h2>About Artciti</h2></div>
+        <div class="pra"><p>Welcome to Artciti, the very first online art
+                gallery in
+                Pakistan. Set up in January of 2014, Artciti has become one
+                of the most well-known art galleries in the Country. In a
+                short span of 11 years, Artciti has held over 123
+                exhibitions of various well-known as well as up-coming
+                Pakistani artists. We have also exhibited works of
+                international artists in Pakistan, thus offering local
+                clientele access to works of artists from abroad. We have
+                also been active members of International Water Color
+                Association (local chapter) to help promote Pakistani art
+                locally as well as worldwide and also to encourage
+                international artists to come to Pakistan and exhibit their
+                work here.
+                <br><br>
+
+                The gallery carries one of the largest collection of
+                Pakistani art pieces from various genres, including
+                abstract, calligraphy, landscape, figurative, miniature,
+                seascape etc. Because of our collection, we have been able
+                to help Pakistani artists reach every corner of the world.
+                From west coast of United States all the way to Australia,
+                our clientele is worldwide.
+                <br><br>
+
+                With the highest following online for any Pakistani art
+                gallery, our mission remains to provide a platform, to
+                Pakistani artists, that has the real ability to showcase
+                their work worldwide and help them gain appreciation and
+                much greater market access..</p></div>
+
+        <div class="footer-1">
+            <div>
+                <img src="./images/img-00.jpg" alt>
+            </div>
+            <div class="footer-inner">
+                <li><i class="fa-solid fa-mobile-retro"></i> +92 21 35250496-95,
+                    +92 336 2700975, +92 301 3354954</li>
+                <li><i class="fa-solid fa-clock"></i> Online Always Open -
+                    Ramzan Timing 11:30 AM to 08:30 PM</li>
+                <li><i class="fa-solid fa-location-dot"></i> Plot # 36C, 2nd
+                    Floor, Bukhari Commercial Lane 13, Khayaban-e-Shujaat, Phase
+                    VI, DHA, Karachi, Pakistan.</li>
+                <li><i class="fa-solid fa-envelope"></i> info@artciti.com</li>
+                <li><i class="fa-solid fa-sack-dollar"></i> artcitionline</li>
+            </div>
+        </div>
+        <footer class="footer">
+            <div class="footer-2">
+                <h2>Customer Service</h2>
+                <div>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Site Map</a></li>
+                </div>
+            </div>
+            <div class="foter-3">
+                <h2>Information</h2>
+                <div>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Terms and Condition</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Delivery Information</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </div>
+            </div>
+            <div class="footer-4">
+                <h2>My Account</h2>
+                <div>
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Order History</a></li>
+                    <li><a href="#">Wish List</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                </div>
+            </div>
+
+        </footer>
+    </body>
+</html>
+<script src="./js.js"></script>
